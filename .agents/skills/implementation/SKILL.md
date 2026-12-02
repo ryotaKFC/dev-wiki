@@ -10,6 +10,13 @@ Keep changes scoped and verify the behavior affected by the change.
 
 ## Learned rules
 
+**[MUST] リポジトリ内のSKILL.mdを日本語で記述する**
+
+- Reason: リポジトリの運用文書とレビュー言語を日本語へ統一し、SKILLの意図を確認しやすくするため。
+- Finding: 2026-12-02、ユーザー修正: 新規作成したADR作成SKILLを英語ではなく日本語にする。
+- Scope: 新規作成または更新する `.agents/skills/**/SKILL.md` のfrontmatterの説明と本文。SKILL名、パス、技術名などの識別子は正式な表記を維持する。
+- Verification: 変更したSKILLの説明と本文が日本語で、識別子だけが必要に応じて英語表記になっていることを確認する。
+
 **[MUST] Author application styles with StyleX**
 
 - Reason: StyleX is the repository-standard styling system and produces typed, colocated atomic CSS through the Vite build.

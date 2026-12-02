@@ -1,40 +1,40 @@
 ---
 name: adr-creator
-description: Create or supersede Architecture Decision Records for important dev-wiki technical decisions. Use when a decision affects multiple implementations, establishes a lasting constraint, or needs its alternatives and consequences recorded; do not use for routine implementation details.
+description: dev-wikiの重要な技術判断についてADRを新規作成または置き換える。複数の実装に影響する判断、長期的な制約、代替案と結果を残す必要がある判断に使用し、局所的な実装詳細には使用しない。
 ---
 
-# Create a dev-wiki ADR
+# dev-wikiのADRを作成する
 
-Record a durable technical decision in `docs/adr` without rewriting the history of previously accepted decisions.
+採用済みの判断の履歴を書き換えず、長期的に参照する技術判断を `docs/adr` へ記録する。
 
-## Before writing
+## 作成前
 
-1. Read `AGENTS.md`, `docs/adr/README.md`, `docs/adr/template.md`, and the existing ADRs related to the decision.
-2. Read the relevant requirements and implementation. Describe the repository as it exists; do not invent constraints or alternatives.
-3. Confirm that the subject warrants an ADR. Use ordinary code or PR documentation when the choice is local, easily reversible, or has no lasting architectural effect.
-4. If the decision is not yet made, create a `Proposed` ADR. Ask the user only when a missing choice would materially change the decision.
+1. `AGENTS.md`、`docs/adr/README.md`、`docs/adr/template.md`、判断に関連する既存ADRを読む。
+2. 関連する要件と実装を読む。リポジトリの現状を記述し、存在しない制約や代替案を作らない。
+3. ADRへ残すべき判断か確認する。局所的、容易に戻せる、または長期的な設計へ影響しない選択は、通常のコードやPRの説明へ記録する。
+4. 判断が確定していない場合は `Proposed` のADRを作成する。不足する選択によって判断内容が大きく変わる場合だけ、ユーザーへ確認する。
 
-## Create the record
+## ADRの作成
 
-- Choose the next unused four-digit number. Never reuse or renumber an existing ADR.
-- Name the file `<number>-<english-kebab-case-title>.md`.
-- Follow `docs/adr/template.md`; remove all placeholder text from the completed record.
-- Write the ADR in Japanese. Keep technology names and identifiers in their canonical form.
-- Set `Date` to the decision date in `YYYY-MM-DD` format. Do not backdate a retrospective record unless the original decision date is supported by repository evidence.
-- Explain the concrete context, decision drivers, credible alternatives, selected decision, positive and negative consequences, and actionable follow-up.
-- Give the selected option the same level of scrutiny as the rejected options. Do not turn the ADR into a promotional document.
-- Link to requirements or other ADRs when the relationship helps a future reader understand the decision.
+- 未使用の次の4桁の番号を選ぶ。既存ADRの番号を再利用または振り直さない。
+- ファイル名は `<番号>-<英語のケバブケースのタイトル>.md` とする。
+- `docs/adr/template.md` に従い、完成したADRからプレースホルダーをすべて削除する。
+- ADRは日本語で記述し、技術名と識別子は正式な表記を維持する。
+- `Date` は判断した日を `YYYY-MM-DD` 形式で記録する。過去の判断を後から記録する場合、リポジトリ上の根拠がなければ日付を遡らせない。
+- 具体的な背景、判断基準、実在する代替案、採用した判断、良い結果と悪い結果、実行可能なフォローアップを記載する。
+- 採用案も不採用案と同じ基準で評価し、ADRを採用技術の宣伝文書にしない。
+- 要件や別のADRとの関係が将来の読者の理解に役立つ場合は、相互にリンクする。
 
-## Preserve decision history
+## 判断履歴の保持
 
-- Do not change the decision or tradeoffs of an `Accepted` ADR in place.
-- For a changed decision, create a new ADR with status `Accepted` or `Proposed`, mark the old ADR `Superseded`, and add reciprocal links.
-- Use `Deprecated` only when the decision should no longer be followed and there is no direct replacement.
-- Meaning-preserving corrections such as typos, broken links, and clarifications may update the existing ADR.
+- `Accepted` のADRに記録された判断やトレードオフを直接変更しない。
+- 判断を変更する場合は、`Accepted` または `Proposed` の新しいADRを作成し、古いADRを `Superseded` に変更して相互リンクを追加する。
+- 判断を今後採用しないが、直接の置き換え先がない場合だけ `Deprecated` を使用する。
+- 誤字、リンク切れ、意味を変えない明確化は、既存ADRで修正できる。
 
-## Finish
+## 完了条件
 
-1. Add or update the entry in `docs/adr/README.md` in numeric order.
-2. Check that every relative link resolves and that the record contains no template placeholders.
-3. Run the repository formatter and relevant checks.
-4. Do not commit, push, open a pull request, or change ADR status beyond the user's request.
+1. `docs/adr/README.md` の一覧を番号順に追加または更新する。
+2. すべての相対リンクが解決でき、ADRにテンプレートのプレースホルダーが残っていないことを確認する。
+3. リポジトリのフォーマッターと関連するチェックを実行する。
+4. ユーザーの依頼範囲を超えてコミット、push、PR作成、ADRの状態変更を行わない。
