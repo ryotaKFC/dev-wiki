@@ -1,4 +1,4 @@
-# 個人用ナレッジWiki 要件定義
+# 機能要件
 
 ## 文書情報
 
@@ -225,27 +225,3 @@ Codexとの会話で学んだ内容を、そのセッション限りで終わら
 - Codexレビュー・修正用GitHub Actionsの共通実装
 - Codexレビューで使う共通 `AGENTS.md` とプロンプトの管理
 - 上記の共通設定を管理する別リポジトリの設計と運用
-
-## 非機能要件
-
-### 対応ブラウザ
-
-- デスクトップとAndroidでは最新版Google Chromeを最優先にする。
-- 最新版Safari、Firefox、Microsoft Edgeでも記事の閲覧と検索を利用できる。
-- 最新版iOS Safariでも記事の閲覧と検索を利用できる。
-- Internet Explorerと古いブラウザは対象外とする。
-
-### 公開と検索エンジン
-
-- 検証済み記事は検索エンジンのクロールを許可する。
-- 検索エンジンからの流入は許可するが、初期版の主要目的にはしない。
-
-## 主要な技術方針
-
-- フレームワーク: Astro
-- コンテンツ: Astro Content Collections、Markdown
-- UI: Astroを基本とし、必要な箇所だけReactとshadcn/ui
-- 図: Mermaid
-- ホスティング: Cloudflare Workers
-- ソース・履歴・バックアップ: GitHub
-- 自動化: GitHub Actions、Codexレビュー、Codex修正、GitHub自動マージ

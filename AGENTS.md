@@ -25,3 +25,9 @@ When creating a new article and opening its pull request, read and follow
 `.agents/skills/article-pr/SKILL.md`. Use its helper script so the workflow can
 run from any session without changing the branch or files in the caller's
 current worktree.
+
+## Architecture decisions
+
+When creating or superseding an Architecture Decision Record, read and follow
+`.agents/skills/adr-creator/SKILL.md`. Keep accepted decisions immutable and
+record a changed decision in a new ADR.

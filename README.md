@@ -52,7 +52,9 @@ pnpm deploy
 
 ## Reference
 
-- [要件定義](documents/要件定義.md)
+- [プロジェクトドキュメント](docs/README.md)
+- [機能要件](docs/requirements/functional-requirements.md)
+- [Architecture Decision Records](docs/adr/README.md)
 - [Astro Documentation](https://docs.astro.build/)
 - [Astro on Cloudflare Workers](https://developers.cloudflare.com/workers/framework-guides/web-apps/astro/)
 
