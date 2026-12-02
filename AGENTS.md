@@ -31,3 +31,9 @@ current worktree.
 When creating or superseding an Architecture Decision Record, read and follow
 `.agents/skills/adr-creator/SKILL.md`. Keep accepted decisions immutable and
 record a changed decision in a new ADR.
+
+## Code comments
+
+When adding or reviewing code comments, read and follow
+`.agents/skills/code-comment/SKILL.md`. Keep feature-local, non-obvious design
+reasons close to the code and record cross-cutting decisions as ADRs.

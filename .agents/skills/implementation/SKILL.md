@@ -17,6 +17,13 @@ Keep changes scoped and verify the behavior affected by the change.
 - Scope: 新規作成または更新する `.agents/skills/**/SKILL.md` のfrontmatterの説明と本文。SKILL名、パス、技術名などの識別子は正式な表記を維持する。
 - Verification: 変更したSKILLの説明と本文が日本語で、識別子だけが必要に応じて英語表記になっていることを確認する。
 
+**[MUST] 設計判断を影響範囲に応じた場所へ記録する**
+
+- Reason: 1機能の実装理由を遠いADRだけに置くとコード変更時に見落としやすく、横断的な判断を1箇所のコメントだけに置くと他の実装から発見できないため。
+- Finding: 2026-12-02、PRレビュー: ADRの作成基準を明確にし、1機能に閉じる設計判断はコードの近くへコメントを置く。
+- Scope: 新規実装、設計変更、ADR、非自明なコードコメント。
+- Verification: 1機能内の非自明な理由は関連コードの近くにあり、複数機能または長期的な制約へ影響する判断はADRに記録されていることを確認する。
+
 **[MUST] Author application styles with StyleX**
 
 - Reason: StyleX is the repository-standard styling system and produces typed, colocated atomic CSS through the Vite build.
